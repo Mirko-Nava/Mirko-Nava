@@ -1,6 +1,6 @@
 # Hi there, I'm Mirko Nava
 
-Researcher @ [Robotics Lab](https://idsia-robotics.github.io/) of [IDSIA](http://www.idsia.ch/idsia_en.html) in Switzerland 🇨🇭, on Self-Supervised Robot Learning for Visual Perception.
+Researcher @ [LEON](https://leon.idsia.ch) robotics lab of [IDSIA](http://www.idsia.ch/idsia_en.html) in Switzerland 🇨🇭, on Self-Supervised Robot Learning for Visual Perception.
 
 [<img align="left" alt="Website" width="50vmin" src="https://raw.githubusercontent.com/Mirko-Nava/Mirko-Nava/refs/heads/master/img/website.svg" />](https://mirko.nava.website)
 [<img align="left" alt="LinkedIn" width="50vmin" src="https://raw.githubusercontent.com/Mirko-Nava/Mirko-Nava/refs/heads/master/img/linkedin.svg" />](https://www.linkedin.com/in/mirko-nava)
